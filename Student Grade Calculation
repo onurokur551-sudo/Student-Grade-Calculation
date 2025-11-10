@@ -1,0 +1,23 @@
+isim = input("Öğrencinin Adı ve Soyadını Giriniz: ")
+vize = float(input("Öğrencinin Vize Puanını Giriniz: "))
+final = float(input("Öğrencinin Final Puanını Giriniz: "))
+ortalama = (vize / 100 * 40)+(final / 100 * 60)
+
+if ortalama >= 85:
+    print("Puanınız", ortalama, "Tebrikler AA ile geçtiniz!")
+
+if ortalama >= 70 and ortalama < 85:
+    print("Puanınız", ortalama, "Tebrikler BA ile geçtiniz!")
+
+if ortalama >= 60 and ortalama < 70:
+    print("Puanınız", ortalama, "Tebrikler BB ile geçtiniz!")
+
+if ortalama >= 50 and ortalama < 60:
+    print("Puanınız", ortalama, "Tebrikler CB ile geçtiniz")
+
+if ortalama >= 40 and ortalama <50:
+    print("Puanınız", ortalama, "CC ile geçtiniz...")
+
+elif ortalama < 40:
+    print("Puanınız", ortalama, "Malesef kaldınız :( ")
+    
